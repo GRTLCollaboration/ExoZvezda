@@ -1,6 +1,6 @@
 # ExoZvezda
 
-[![DOI](https://zenodo.org/badge/868938321.svg)](https://doi.org/10.5281/zenodo.23403432)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23403433.svg)](https://doi.org/10.5281/zenodo.23403433)
 
 ExoZvezda is an open-source code for performing simulations of exotic compact objects, based on the publicly available 
 3+1 numerical relativity code [GRChombo](https://github.com/GRChombo/GRChombo). It inherits all of the capabilities of the main code and is developed and maintained by a collaboration of numerical relativists with a wide range of research interests, from early universe cosmology to astrophysics and mathematical general relativity. 
